@@ -103,5 +103,5 @@ def get_country_info(country_code):
     country_cache[country_code] = data
     return data
 
-
-main()
+if __name__ == "__main__":
+    main()
